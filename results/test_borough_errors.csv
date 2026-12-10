@@ -1,0 +1,5 @@
+pickup_borough,trips,mae,bias
+Bronx,21,10.635,1.431
+Brooklyn,72,10.23,1.424
+Manhattan,1122,5.681,0.003
+Queens,146,7.914,-0.102

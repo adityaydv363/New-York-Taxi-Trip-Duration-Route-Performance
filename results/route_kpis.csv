@@ -1,0 +1,11 @@
+pickup_borough,dropoff_borough,trip_count,avg_trip_min,pct_over_30_min
+Queens,Brooklyn,62,37.0,61.29
+Queens,Manhattan,224,34.85,57.14
+Manhattan,Queens,163,33.68,53.99
+Manhattan,Brooklyn,153,27.96,36.6
+Brooklyn,Manhattan,67,29.06,34.33
+Manhattan,Bronx,55,25.07,27.27
+Bronx,Bronx,62,19.43,17.74
+Brooklyn,Brooklyn,276,14.86,10.51
+Queens,Queens,329,12.37,4.86
+Manhattan,Manhattan,4860,11.51,2.24

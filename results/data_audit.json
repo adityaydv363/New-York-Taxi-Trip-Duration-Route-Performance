@@ -1,0 +1,8 @@
+{
+  "source_rows": 6433,
+  "duplicates_removed": 0,
+  "missing_timestamp_or_location": 50,
+  "outside_1_to_120_minutes": 55,
+  "retained": 6328,
+  "source_sha256": "08d6d71784dbaa2651fee37fc03389754194c05d72d2d19cbc2c799dea6ac09d"
+}
